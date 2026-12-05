@@ -1,4 +1,4 @@
-VERSION 4.5.0.1
+VERSION 4.5.0.2
 * Migrating to a new repo, this will be all of the 4.5.0.* updates (should be 2!)
 
 VERSION 4.5
